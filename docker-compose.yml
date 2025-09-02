@@ -1,0 +1,61 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+    container_name: flask_app
+    ports:
+      - "5000:5000"  # Expose Flask app on port 5000
+    environment:
+      FLASK_ENV: development
+      SQLALCHEMY_DATABASE_URI: mysql+pymysql://sparx:sparx@db/video_processing
+      CELERY_BROKER_URL: amqp://guest:guest@rabbitmq:5672/
+      CELERY_RESULT_BACKEND: rpc://
+    depends_on:
+      - db
+      - rabbitmq
+    volumes:
+      - .:/app  # Mount project directory inside the container
+
+  worker:
+    build:
+      context: .
+    container_name: celery_worker
+    environment:
+      FLASK_ENV: development
+      SQLALCHEMY_DATABASE_URI: mysql+pymysql://sparx:sparx@db/video_processing
+      CELERY_BROKER_URL: amqp://guest:guest@rabbitmq:5672/
+      CELERY_RESULT_BACKEND: rpc://
+    command: celery -A factory.celery worker --loglevel=info
+    depends_on:
+      - db
+      - rabbitmq
+    volumes:
+      - .:/app
+
+  rabbitmq:
+    image: rabbitmq:management
+    container_name: rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    environment:
+      RABBITMQ_DEFAULT_USER: guest
+      RABBITMQ_DEFAULT_PASS: guest
+
+  db:
+    image: mysql:8.0
+    container_name: mysql_db
+    environment:
+      MYSQL_ROOT_PASSWORD: sparx
+      MYSQL_DATABASE: video_processing
+      MYSQL_USER: sparx
+      MYSQL_PASSWORD: sparx
+    ports:
+      - "3306:3306"  # Expose MySQL on port 3306
+    volumes:
+      - db_data:/var/lib/mysql
+
+volumes:
+  db_data:

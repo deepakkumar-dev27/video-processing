@@ -1,0 +1,413 @@
+{% extends "admin_base.html" %}
+
+{% block title %}Client Management{% endblock %}
+
+{% block content %}
+<div class="page-title">
+    <h1><i class="bi bi-people"></i> Client Management</h1>
+    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#addClientModal">
+        <i class="bi bi-plus-circle"></i> Add New Client
+    </button>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-hover">
+                <thead>
+                    <tr>
+                        <th>Client ID</th>
+                        <th>Hash Token</th>
+                        <th>Storage</th>
+                        <th>Created At</th>
+                        <th class="text-end">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for client in clients %}
+                    <tr>
+                        <td>{{ client.client_id }}</td>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                <span class="text-truncate" style="max-width: 200px;">{{ client.hash_token }}</span>
+                                <button class="btn btn-icon btn-light ms-2" onclick="copyToClipboard(this)" data-clipboard-text="{{ client.hash_token }}">
+                                    <i class="bi bi-clipboard"></i>
+                                </button>
+                            </div>
+                        </td>
+                        <td>
+                            {% if client.storage == 'r2' %}
+                            <span class="badge bg-info">Cloudflare R2</span>
+                            {% else %}
+                            <span class="badge bg-primary">AWS S3</span>
+                            {% endif %}
+                        </td>
+                        <td>{{ client.created_at.strftime('%Y-%m-%d %H:%M') }}</td>
+                        <td>
+                            <div class="d-flex justify-content-end gap-2">
+                                <button class="btn btn-icon btn-primary" onclick="editClient('{{ client.client_id }}')">
+                                    <i class="bi bi-pencil"></i>
+                                </button>
+                                <button class="btn btn-icon btn-info" onclick="viewClient('{{ client.client_id }}')">
+                                    <i class="bi bi-eye"></i>
+                                </button>
+                                <button class="btn btn-icon btn-danger" onclick="deleteClient('{{ client.client_id }}', '{{ client.client_id }}')">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- Add Client Modal -->
+<div class="modal fade" id="addClientModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title"><i class="bi bi-plus-circle"></i> Add New Client</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form id="addClientForm">
+                    <div class="mb-3">
+                        <label for="storage" class="form-label">Storage Type</label>
+                        <select class="form-select" id="storage" name="storage" required>
+                            <option value="s3">AWS S3</option>
+                            <option value="r2">Cloudflare R2</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="access_key" class="form-label">Access Key</label>
+                        <input type="text" class="form-control" id="access_key" name="access_key" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="secret_key" class="form-label">Secret Key</label>
+                        <input type="password" class="form-control" id="secret_key" name="secret_key" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="bucket" class="form-label">Bucket Name</label>
+                        <input type="text" class="form-control" id="bucket" name="bucket" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="cloud_endpoint" class="form-label">Cloud Endpoint</label>
+                        <input type="text" class="form-control" id="cloud_endpoint" name="cloud_endpoint" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="file_endpoint" class="form-label">File Endpoint</label>
+                        <input type="text" class="form-control" id="file_endpoint" name="file_endpoint" required>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn btn-primary" onclick="submitAddClientForm()">Add Client</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- View Client Modal -->
+<div class="modal fade" id="viewClientModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title"><i class="bi bi-eye"></i> View Client Details</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="viewClientBody">
+                <!-- Content will be dynamically loaded -->
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Edit Client Modal -->
+<div class="modal fade" id="editClientModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title"><i class="bi bi-pencil"></i> Edit Client</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form id="editClientForm">
+                    <input type="hidden" id="edit_client_id" name="client_id">
+                    <div class="mb-3">
+                        <label for="edit_storage" class="form-label">Storage Type</label>
+                        <select class="form-select" id="edit_storage" name="storage" required>
+                            <option value="s3">AWS S3</option>
+                            <option value="r2">Cloudflare R2</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="edit_access_key" class="form-label">Access Key</label>
+                        <input type="text" class="form-control" id="edit_access_key" name="access_key" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="edit_secret_key" class="form-label">Secret Key</label>
+                        <input type="password" class="form-control" id="edit_secret_key" name="secret_key" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="edit_bucket" class="form-label">Bucket Name</label>
+                        <input type="text" class="form-control" id="edit_bucket" name="bucket" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="edit_cloud_endpoint" class="form-label">Cloud Endpoint</label>
+                        <input type="text" class="form-control" id="edit_cloud_endpoint" name="cloud_endpoint" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="edit_file_endpoint" class="form-label">File Endpoint</label>
+                        <input type="text" class="form-control" id="edit_file_endpoint" name="file_endpoint" required>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn btn-primary" onclick="submitEditClientForm()">Save Changes</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+<script>
+function showError(message) {
+    const alertHtml = `
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            ${message}
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    `;
+    document.querySelector('.page-title').insertAdjacentHTML('afterend', alertHtml);
+}
+
+function showSuccess(message) {
+    const alertHtml = `
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            ${message}
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    `;
+    document.querySelector('.page-title').insertAdjacentHTML('afterend', alertHtml);
+}
+
+function copyToClipboard(button) {
+    const text = button.getAttribute('data-clipboard-text');
+    navigator.clipboard.writeText(text).then(() => {
+        const icon = button.querySelector('i');
+        icon.classList.remove('bi-clipboard');
+        icon.classList.add('bi-clipboard-check');
+        setTimeout(() => {
+            icon.classList.remove('bi-clipboard-check');
+            icon.classList.add('bi-clipboard');
+        }, 2000);
+    });
+}
+
+function viewClient(clientId) {
+    fetch(`/admin/client/${clientId}`)
+        .then(response => {
+            if (!response.ok) {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
+            return response.json();
+        })
+        .then(data => {
+            if (data.error) {
+                throw new Error(data.error);
+            }
+            
+            document.getElementById('viewClientBody').innerHTML = `
+                <div class="table-responsive">
+                    <table class="table">
+                        <tr>
+                            <th style="width: 200px;">Client ID</th>
+                            <td>${data.client_id}</td>
+                        </tr>
+                        <tr>
+                            <th>Hash Token</th>
+                            <td>
+                                <div class="d-flex align-items-center">
+                                    <span class="text-truncate">${data.hash_token}</span>
+                                    <button class="btn btn-icon btn-light ms-2" onclick="copyToClipboard(this)" data-clipboard-text="${data.hash_token}">
+                                        <i class="bi bi-clipboard"></i>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th>Storage Type</th>
+                            <td>
+                                <span class="badge bg-${data.storage === 'r2' ? 'info' : 'primary'}">
+                                    ${data.storage === 'r2' ? 'Cloudflare R2' : 'AWS S3'}
+                                </span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th>Access Key</th>
+                            <td>${data.access_key}</td>
+                        </tr>
+                        <tr>
+                            <th>Secret Key</th>
+                            <td>********</td>
+                        </tr>
+                        <tr>
+                            <th>Bucket</th>
+                            <td>${data.bucket}</td>
+                        </tr>
+                        <tr>
+                            <th>Cloud Endpoint</th>
+                            <td>${data.cloud_endpoint}</td>
+                        </tr>
+                        <tr>
+                            <th>File Endpoint</th>
+                            <td>${data.file_endpoint}</td>
+                        </tr>
+                    </table>
+                </div>
+            `;
+            
+            new bootstrap.Modal(document.getElementById('viewClientModal')).show();
+        })
+        .catch(error => {
+            showError('Error loading client details: ' + error.message);
+        });
+}
+
+function editClient(clientId) {
+    fetch(`/admin/client/${clientId}`)
+        .then(response => {
+            if (!response.ok) {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
+            return response.json();
+        })
+        .then(data => {
+            if (data.error) {
+                throw new Error(data.error);
+            }
+            
+            document.getElementById('edit_client_id').value = data.client_id;
+            document.getElementById('edit_storage').value = data.storage;
+            document.getElementById('edit_access_key').value = data.access_key;
+            document.getElementById('edit_bucket').value = data.bucket;
+            document.getElementById('edit_cloud_endpoint').value = data.cloud_endpoint;
+            document.getElementById('edit_file_endpoint').value = data.file_endpoint;
+            
+            new bootstrap.Modal(document.getElementById('editClientModal')).show();
+        })
+        .catch(error => {
+            showError('Error loading client details: ' + error.message);
+        });
+}
+
+function submitEditClientForm() {
+    const formData = new FormData(document.getElementById('editClientForm'));
+    const clientId = formData.get('client_id');
+    
+    const data = {
+        storage: formData.get('storage'),
+        access_key: formData.get('access_key'),
+        secret_key: formData.get('secret_key'),
+        bucket: formData.get('bucket'),
+        cloud_endpoint: formData.get('cloud_endpoint'),
+        file_endpoint: formData.get('file_endpoint')
+    };
+    
+    fetch(`/admin/client/edit/${clientId}`, {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(data)
+    })
+    .then(response => {
+        if (!response.ok) {
+            throw new Error(`HTTP error! status: ${response.status}`);
+        }
+        return response.json();
+    })
+    .then(data => {
+        if (data.error) {
+            throw new Error(data.error);
+        }
+        showSuccess(data.message || 'Client updated successfully');
+        setTimeout(() => window.location.reload(), 1000);
+    })
+    .catch(error => {
+        showError('Error updating client: ' + error.message);
+    });
+}
+
+function submitAddClientForm() {
+    const formData = new FormData(document.getElementById('addClientForm'));
+    
+    const data = {
+        storage: formData.get('storage'),
+        access_key: formData.get('access_key'),
+        secret_key: formData.get('secret_key'),
+        bucket: formData.get('bucket'),
+        cloud_endpoint: formData.get('cloud_endpoint'),
+        file_endpoint: formData.get('file_endpoint')
+    };
+    
+    fetch('/admin/client/add', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(data)
+    })
+    .then(response => {
+        if (!response.ok) {
+            throw new Error(`HTTP error! status: ${response.status}`);
+        }
+        return response.json();
+    })
+    .then(data => {
+        if (data.error) {
+            throw new Error(data.error);
+        }
+        showSuccess(data.message || 'Client added successfully');
+        setTimeout(() => window.location.reload(), 1000);
+    })
+    .catch(error => {
+        showError('Error adding client: ' + error.message);
+    });
+}
+
+function deleteClient(clientId, clientName) {
+    if (confirm(`Are you sure you want to delete client ${clientName}?`)) {
+        fetch(`/admin/client/delete/${clientId}`, {
+            method: 'POST'
+        })
+        .then(response => {
+            if (!response.ok) {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
+            return response.json();
+        })
+        .then(data => {
+            if (data.error) {
+                throw new Error(data.error);
+            }
+            showSuccess(data.message || 'Client deleted successfully');
+            setTimeout(() => window.location.reload(), 1000);
+        })
+        .catch(error => {
+            showError('Error deleting client: ' + error.message);
+        });
+    }
+}
+</script>
+{% endblock %}

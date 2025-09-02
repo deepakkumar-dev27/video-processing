@@ -1,0 +1,1214 @@
+ * Serving Flask app 'factory'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.2.145:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 476-897-135
+10.0.3.3 - - [28/Nov/2024 10:44:24] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:44:39] "GET /status/73 HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:45:00] "GET /status/73 HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:45:02] "GET /status/73 HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:45:03] "GET /status/73 HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:45:20] "GET /status/73 HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:45:21] "GET /status/73 HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:45:24] "GET /status/73 HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:45:25] "GET /status/73 HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:45:26] "GET /status/73 HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:45:27] "GET /status/73 HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:45:28] "GET /status/73 HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:45:29] "GET /status/73 HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:45:30] "GET /status/73 HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:45:30] "GET /status/73 HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:46:36] "GET /status/73 HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:46:40] "GET /status/73 HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:46:51] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:47:07] "GET /video/73 HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:49:41] "POST /upload-files HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/56e1ff0b63f14e53b758c8ab8c1858c1.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: isommp42
+    creation_time   : 2024-11-28T10:18:34.000000Z
+    com.android.version: 14
+  Duration: 00:00:29.86, start: 0.000000, bitrate: 1248 kb/s
+  Stream #0:0[0x1](eng): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/bt470bg/smpte170m, progressive), 720x1606, 1242 kb/s, 53.41 fps, 60 tbr, 90k tbn (default)
+    Metadata:
+      creation_time   : 2024-11-28T10:18:34.000000Z
+      handler_name    : VideoHandle
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x645570a1bbc0] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x6455706d5880] frame id #30 (pts_time=0.492778) selected from a set of 100 images
+[swscaler @ 0x645570a1bbc0] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/80b3f06d9fe74c95a839052bdf72cb34_thumbnail.jpg':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: isommp42
+    com.android.version: 14
+    encoder         : Lavf60.16.100
+  Stream #0:0(eng): Video: mjpeg, yuvj420p(pc, bt470bg/bt470bg/smpte170m, progressive), 640x1428, q=2-31, 200 kb/s, 60 fps, 60 tbn (default)
+    Metadata:
+      creation_time   : 2024-11-28T10:18:34.000000Z
+      handler_name    : VideoHandle
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=6.8 size=       0kB time=00:00:00.50 bitrate=   0.0kbits/s speed=1.24x    [image2 @ 0x645570698c40] The specified filename '/tmp/80b3f06d9fe74c95a839052bdf72cb34_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x645570698c40] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[Parsed_thumbnail_0 @ 0x6455706d5880] frame id #0 (pts_time=1.659978) selected from a set of 2 images
+[out#0/image2 @ 0x645570616e00] video:24kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.0 q=6.8 Lsize=N/A time=00:00:00.50 bitrate=N/A speed=1.15x    
+10.0.3.3 - - [28/Nov/2024 10:50:19] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:53:50] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:56:09] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:57:45] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 10:58:37] "POST /upload-files HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/7acba06a179d4a259d53332b635046e4.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    creation_time   : 2020-10-06T10:18:07.000000Z
+  Duration: 00:00:15.32, start: 0.000000, bitrate: 5017 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080, 5014 kb/s, 25 fps, 25 tbr, 25 tbn (default)
+    Metadata:
+      creation_time   : 2020-10-06T10:18:07.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : AVC Coding
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x59196258d040] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x5919624c4a00] frame id #30 (pts_time=1.200000) selected from a set of 100 images
+[swscaler @ 0x59196258d040] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/399bd52a16ff4c9a836d54edb3965b40_thumbnail.jpg':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: mjpeg, yuvj420p(pc, bt709, progressive), 640x360, q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      creation_time   : 2020-10-06T10:18:07.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=3.2 size=       0kB time=00:00:01.20 bitrate=   0.0kbits/s speed=1.23x    [image2 @ 0x5919625aa180] The specified filename '/tmp/399bd52a16ff4c9a836d54edb3965b40_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x5919625aa180] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[Parsed_thumbnail_0 @ 0x5919624c4a00] frame id #1 (pts_time=4.040000) selected from a set of 4 images
+[out#0/image2 @ 0x5919624d0700] video:19kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=1.0 q=3.2 Lsize=N/A time=00:00:01.20 bitrate=N/A speed=1.18x    
+10.0.3.3 - - [28/Nov/2024 12:04:29] "POST /upload-files HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/e8261b229a044274bcd98ed48ee661ae.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    creation_time   : 2020-10-06T10:18:07.000000Z
+  Duration: 00:00:15.32, start: 0.000000, bitrate: 5017 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080, 5014 kb/s, 25 fps, 25 tbr, 25 tbn (default)
+    Metadata:
+      creation_time   : 2020-10-06T10:18:07.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : AVC Coding
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x58d221f4a040] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x58d221e81a00] frame id #30 (pts_time=1.200000) selected from a set of 100 images
+[swscaler @ 0x58d221f4a040] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/b5fc75934bb44bfaa8eeaa44b3bfd35b_thumbnail.jpg':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: mjpeg, yuvj420p(pc, bt709, progressive), 640x360, q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      creation_time   : 2020-10-06T10:18:07.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=3.2 size=       0kB time=00:00:01.20 bitrate=   0.0kbits/s speed=1.29x    [image2 @ 0x58d221f67180] The specified filename '/tmp/b5fc75934bb44bfaa8eeaa44b3bfd35b_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x58d221f67180] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[Parsed_thumbnail_0 @ 0x58d221e81a00] frame id #1 (pts_time=4.040000) selected from a set of 4 images
+[out#0/image2 @ 0x58d221e8d700] video:19kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.0 q=3.2 Lsize=N/A time=00:00:01.20 bitrate=N/A speed=1.24x    
+10.0.3.3 - - [28/Nov/2024 12:17:24] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 13:01:24] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 13:19:16] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+Traceback (most recent call last):
+  File "/home/sparx/video-processing/myenv/lib/python3.12/site-packages/flask/app.py", line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sparx/video-processing/myenv/lib/python3.12/site-packages/flask/app.py", line 1514, in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sparx/video-processing/myenv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sparx/video-processing/myenv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sparx/video-processing/myenv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sparx/video-processing/myenv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sparx/video-processing/routes.py", line 17, in upload_video
+    file = request.files["file"]
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sparx/video-processing/myenv/lib/python3.12/site-packages/werkzeug/datastructures/structures.py", line 238, in __getitem__
+    raise exceptions.BadRequestKeyError(key)
+werkzeug.exceptions.BadRequestKeyError: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.
+KeyError: 'file'
+10.0.3.3 - - [28/Nov/2024 13:19:29] "POST /upload HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/0eff8d3ee39445c090b4be3aafc0eb79.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    creation_time   : 2021-03-20T05:37:59.000000Z
+  Duration: 00:00:05.72, start: 0.000000, bitrate: 2498 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 720x1280, 2494 kb/s, 25 fps, 25 tbr, 25 tbn (default)
+    Metadata:
+      creation_time   : 2021-03-20T05:37:59.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : AVC Coding
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x572c5695cf40] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x572c569246c0] frame id #42 (pts_time=1.680000) selected from a set of 100 images
+[swscaler @ 0x572c5695cf40] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/886efb3d76a5408b8667e162e3a57114_thumbnail.jpg':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: mjpeg, yuvj420p(pc, bt709, progressive), 640x1138, q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      creation_time   : 2021-03-20T05:37:59.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=4.0 size=       0kB time=00:00:01.68 bitrate=   0.0kbits/s speed=3.99x    [image2 @ 0x572c5691bf80] The specified filename '/tmp/886efb3d76a5408b8667e162e3a57114_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x572c5691bf80] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[Parsed_thumbnail_0 @ 0x572c569246c0] frame id #1 (pts_time=4.040000) selected from a set of 4 images
+[out#0/image2 @ 0x572c5689c480] video:47kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.0 q=4.0 Lsize=N/A time=00:00:01.68 bitrate=N/A speed=3.73x    
+10.0.3.3 - - [28/Nov/2024 13:39:47] "POST /upload-files HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/b04b88e0b2ff4b399656623a86846d28.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    creation_time   : 2021-03-20T05:37:59.000000Z
+  Duration: 00:00:05.72, start: 0.000000, bitrate: 2498 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 720x1280, 2494 kb/s, 25 fps, 25 tbr, 25 tbn (default)
+    Metadata:
+      creation_time   : 2021-03-20T05:37:59.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : AVC Coding
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x5585d8fa3f40] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x5585d8f6b6c0] frame id #42 (pts_time=1.680000) selected from a set of 100 images
+[swscaler @ 0x5585d8fa3f40] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/0a2aae3691674d36aa1d633f0779e5ca_thumbnail.jpg':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: mjpeg, yuvj420p(pc, bt709, progressive), 640x1138, q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      creation_time   : 2021-03-20T05:37:59.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=4.0 size=       0kB time=00:00:01.68 bitrate=   0.0kbits/s speed=3.98x    [image2 @ 0x5585d8f62f80] The specified filename '/tmp/0a2aae3691674d36aa1d633f0779e5ca_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x5585d8f62f80] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[Parsed_thumbnail_0 @ 0x5585d8f6b6c0] frame id #1 (pts_time=4.040000) selected from a set of 4 images
+[out#0/image2 @ 0x5585d8ee3480] video:47kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.0 q=4.0 Lsize=N/A time=00:00:01.68 bitrate=N/A speed=3.73x    
+10.0.3.3 - - [28/Nov/2024 13:43:47] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 13:51:02] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 13:51:07] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+Traceback (most recent call last):
+  File "/home/sparx/video-processing/myenv/lib/python3.12/site-packages/flask/app.py", line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sparx/video-processing/myenv/lib/python3.12/site-packages/flask/app.py", line 1514, in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sparx/video-processing/myenv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sparx/video-processing/myenv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sparx/video-processing/myenv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sparx/video-processing/myenv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sparx/video-processing/routes.py", line 17, in upload_video
+    file = request.files["file"]
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sparx/video-processing/myenv/lib/python3.12/site-packages/werkzeug/datastructures/structures.py", line 238, in __getitem__
+    raise exceptions.BadRequestKeyError(key)
+werkzeug.exceptions.BadRequestKeyError: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.
+KeyError: 'file'
+10.0.3.3 - - [28/Nov/2024 13:53:05] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 13:53:20] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 13:53:55] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 13:54:46] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 13:55:05] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 13:59:34] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 14:00:32] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 14:01:50] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 14:02:29] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 14:08:17] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 14:11:44] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 14:12:00] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 14:12:40] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 14:19:37] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 14:24:46] "POST /upload-files HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/d77f0554676842b793a4008d5b9a10d8.mp4':
+  Metadata:
+    major_brand     : iso5
+    minor_version   : 512
+    compatible_brands: iso5iso6mp41
+    encoder         : Lavf60.16.100
+  Duration: 00:00:12.00, start: 0.000000, bitrate: 19368 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 19365 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 libx264
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x5c8597476a40] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x5c859748cf00] frame id #59 (pts_time=1.966667) selected from a set of 100 images
+[swscaler @ 0x5c859794bbc0] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/98ab54f6299b4127b443f0e11c9d3579_thumbnail.jpg':
+  Metadata:
+    major_brand     : iso5
+    minor_version   : 512
+    compatible_brands: iso5iso6mp41
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: mjpeg, yuvj420p(pc, bt709, progressive), 640x360 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[image2 @ 0x5c859736fdc0] The specified filename '/tmp/98ab54f6299b4127b443f0e11c9d3579_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x5c859736fdc0] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+frame=    1 fps=0.3 q=6.2 size=N/A time=00:00:01.96 bitrate=N/A speed=0.545x    [Parsed_thumbnail_0 @ 0x5c859748cf00] frame id #2 (pts_time=3.400000) selected from a set of 4 images
+[out#0/image2 @ 0x5c85972f5480] video:28kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.3 q=6.2 Lsize=N/A time=00:00:01.96 bitrate=N/A speed=0.527x    
+10.0.3.3 - - [28/Nov/2024 14:47:35] "POST /upload-files HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/639f3919423a42ae969fd7a983110e67.mp4':
+  Metadata:
+    major_brand     : iso5
+    minor_version   : 512
+    compatible_brands: iso5iso6mp41
+    encoder         : Lavf60.16.100
+  Duration: 00:00:12.00, start: 0.000000, bitrate: 19368 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 19365 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 libx264
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x566f2b099a40] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x566f2b0aff00] frame id #59 (pts_time=1.966667) selected from a set of 100 images
+[swscaler @ 0x566f2b56ebc0] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/f8e287d0f91b4b1484d9b840d40f94e3_thumbnail.jpg':
+  Metadata:
+    major_brand     : iso5
+    minor_version   : 512
+    compatible_brands: iso5iso6mp41
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: mjpeg, yuvj420p(pc, bt709, progressive), 640x360 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[image2 @ 0x566f2af92dc0] The specified filename '/tmp/f8e287d0f91b4b1484d9b840d40f94e3_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x566f2af92dc0] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+frame=    1 fps=0.3 q=6.2 size=N/A time=00:00:01.96 bitrate=N/A speed=0.555x    [Parsed_thumbnail_0 @ 0x566f2b0aff00] frame id #2 (pts_time=3.400000) selected from a set of 4 images
+[out#0/image2 @ 0x566f2af18480] video:28kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.3 q=6.2 Lsize=N/A time=00:00:01.96 bitrate=N/A speed=0.536x    
+10.0.3.3 - - [28/Nov/2024 14:48:32] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 15:30:39] "POST /upload-files HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/d54e05918e2e4b65adeaeb675e821344.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    creation_time   : 2019-11-08T07:16:37.000000Z
+  Duration: 00:00:13.96, start: 0.000000, bitrate: 7981 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160, 7978 kb/s, 25 fps, 25 tbr, 25 tbn (default)
+    Metadata:
+      creation_time   : 2019-11-08T07:16:37.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : AVC Coding
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x5befe8e2db40] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x5befe8e8a7c0] frame id #42 (pts_time=1.680000) selected from a set of 100 images
+[swscaler @ 0x5befe8e2db40] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/8e29d30b1f9a4035b3cdfa36f25a07d2_thumbnail.jpg':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: mjpeg, yuvj420p(pc, bt709, progressive), 640x360, q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      creation_time   : 2019-11-08T07:16:37.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[image2 @ 0x5befe8dce800] The specified filename '/tmp/8e29d30b1f9a4035b3cdfa36f25a07d2_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x5befe8dce800] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+frame=    1 fps=0.3 q=2.9 size=N/A time=00:00:01.68 bitrate=N/A speed=0.478x    [Parsed_thumbnail_0 @ 0x5befe8e8a7c0] frame id #1 (pts_time=4.040000) selected from a set of 4 images
+[out#0/image2 @ 0x5befe8dc98c0] video:14kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.3 q=2.9 Lsize=N/A time=00:00:01.68 bitrate=N/A speed=0.46x    
+10.0.3.3 - - [28/Nov/2024 15:39:26] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 16:46:29] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 16:48:25] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 16:48:29] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 16:48:30] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 18:25:07] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [28/Nov/2024 18:25:21] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 04:27:25] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 05:20:40] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 05:21:31] "POST /upload HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/fc037c3bb6dc4140980e9cf3bee1f335.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41
+    creation_time   : 2024-10-21T14:39:05.000000Z
+  Duration: 00:00:07.17, start: 0.000000, bitrate: 853 kb/s
+  Stream #0:0[0x1](eng): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 518 kb/s, 30 fps, 30 tbr, 30k tbn (default)
+    Metadata:
+      creation_time   : 2024-10-21T14:39:05.000000Z
+      handler_name    : ?Mainconcept Video Media Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : AVC Coding
+  Stream #0:1[0x2](eng): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 316 kb/s (default)
+    Metadata:
+      creation_time   : 2024-10-21T14:39:05.000000Z
+      handler_name    : #Mainconcept MP4 Sound Media Handler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x564ef1a46ec0] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x564ef1939980] frame id #67 (pts_time=2.233333) selected from a set of 100 images
+Output #0, image2, to '/tmp/6fdad87ca5e6417a8b55b9fea9585c51_thumbnail.jpg':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41
+    encoder         : Lavf60.16.100
+  Stream #0:0(eng): Video: mjpeg, yuvj420p(pc, progressive), 640x360 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+    Metadata:
+      creation_time   : 2024-10-21T14:39:05.000000Z
+      handler_name    : ?Mainconcept Video Media Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[image2 @ 0x564ef18f1900] The specified filename '/tmp/6fdad87ca5e6417a8b55b9fea9585c51_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x564ef18f1900] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+frame=    1 fps=0.0 q=3.1 size=N/A time=00:00:00.00 bitrate=N/A dup=67 drop=0 speed=   0x    [Parsed_thumbnail_0 @ 0x564ef1939980] frame id #2 (pts_time=3.400000) selected from a set of 3 images
+[out#0/image2 @ 0x564ef189b040] video:3kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.0 q=3.1 Lsize=N/A time=00:00:00.00 bitrate=N/A dup=67 drop=0 speed=   0x    
+10.0.3.3 - - [29/Nov/2024 05:51:29] "POST /upload-files HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/9b103ce432804c92b4ed7f88402ff6b6.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    creation_time   : 2019-11-08T07:16:37.000000Z
+  Duration: 00:00:13.96, start: 0.000000, bitrate: 7981 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160, 7978 kb/s, 25 fps, 25 tbr, 25 tbn (default)
+    Metadata:
+      creation_time   : 2019-11-08T07:16:37.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : AVC Coding
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x63e033cc7b40] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x63e033d247c0] frame id #42 (pts_time=1.680000) selected from a set of 100 images
+[swscaler @ 0x63e033cc7b40] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/ee771595dd654065b807b7b79a5b2ca9_thumbnail.jpg':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: mjpeg, yuvj420p(pc, bt709, progressive), 640x360, q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      creation_time   : 2019-11-08T07:16:37.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=2.9 size=       0kB time=00:00:01.68 bitrate=   0.0kbits/s speed=0.472x    [image2 @ 0x63e033c68800] The specified filename '/tmp/ee771595dd654065b807b7b79a5b2ca9_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x63e033c68800] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[Parsed_thumbnail_0 @ 0x63e033d247c0] frame id #1 (pts_time=4.040000) selected from a set of 4 images
+[out#0/image2 @ 0x63e033c638c0] video:14kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.3 q=2.9 Lsize=N/A time=00:00:01.68 bitrate=N/A speed=0.453x    
+10.0.3.3 - - [29/Nov/2024 06:16:59] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 06:18:11] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 06:19:11] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 06:23:32] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 06:24:56] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 06:30:18] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 06:32:31] "POST /upload-files HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, webp_pipe, from '/tmp/ceee99339cc24dfcbe9912cbd74616f5.webp':
+  Duration: N/A, bitrate: N/A
+  Stream #0:0: Video: webp, yuv420p(tv, bt470bg/unknown/unknown), 1280x853, 25 fps, 25 tbr, 25 tbn
+Stream mapping:
+  Stream #0:0 -> #0:0 (webp (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x5d0179076600] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x5d0178fde600] frame id #0 (pts_time=0.000000) selected from a set of 1 images
+[swscaler @ 0x5d0179084100] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/42f54381432149d98bf4fc3ddf16a1e8_thumbnail.jpg':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: mjpeg, yuvj420p(pc, bt470bg/unknown/unknown, progressive), 640x427, q=2-31, 200 kb/s, 25 fps, 25 tbn
+    Metadata:
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=5.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    [image2 @ 0x5d0178fddb00] The specified filename '/tmp/42f54381432149d98bf4fc3ddf16a1e8_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x5d0178fddb00] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[out#0/image2 @ 0x5d0178fdbcc0] video:28kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.0 q=5.0 Lsize=N/A time=00:00:00.00 bitrate=N/A speed=   0x    
+10.0.3.3 - - [29/Nov/2024 06:42:45] "POST /upload-files HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/857c81af70224ebab166c9898fffd0a4.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: isommp42
+    creation_time   : 2024-11-28T11:47:58.000000Z
+    com.android.version: 14
+  Duration: 00:00:20.78, start: 0.000000, bitrate: 2521 kb/s
+  Stream #0:0[0x1](eng): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/bt470bg/smpte170m, progressive), 720x1280, 2515 kb/s, 53.42 fps, 60 tbr, 90k tbn (default)
+    Metadata:
+      creation_time   : 2024-11-28T11:47:58.000000Z
+      handler_name    : VideoHandle
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x5c99f526a600] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x5c99f4e5fa80] frame id #31 (pts_time=0.508989) selected from a set of 100 images
+[swscaler @ 0x5c99f52dad00] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/da00fe718c0e45e7bb44d9b7578bb2f1_thumbnail.jpg':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: isommp42
+    com.android.version: 14
+    encoder         : Lavf60.16.100
+  Stream #0:0(eng): Video: mjpeg, yuvj420p(pc, bt470bg/bt470bg/smpte170m, progressive), 640x1138, q=2-31, 200 kb/s, 60 fps, 60 tbn (default)
+    Metadata:
+      creation_time   : 2024-11-28T11:47:58.000000Z
+      handler_name    : VideoHandle
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=6.9 size=       0kB time=00:00:00.51 bitrate=   0.0kbits/s speed=1.62x    [image2 @ 0x5c99f4f37cc0] The specified filename '/tmp/da00fe718c0e45e7bb44d9b7578bb2f1_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x5c99f4f37cc0] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[Parsed_thumbnail_0 @ 0x5c99f4e5fa80] frame id #0 (pts_time=1.661722) selected from a set of 2 images
+[out#0/image2 @ 0x5c99f4e5bdc0] video:26kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.0 q=6.9 Lsize=N/A time=00:00:00.51 bitrate=N/A speed=1.48x    
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/8ce3855eff184d688a26bc33cbe14766.mp4':
+  Metadata:
+    major_brand     : iso6
+    minor_version   : 1
+    compatible_brands: mp42iso6avc1isom
+    creation_time   : 2024-11-28T11:36:36.000000Z
+  Duration: 00:00:19.79, start: 0.000000, bitrate: 1046 kb/s
+  Stream #0:0[0x1](eng): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/bt470bg/smpte170m, progressive), 720x1280, 1043 kb/s, 31.08 fps, 60 tbr, 90k tbn (default)
+    Metadata:
+      creation_time   : 2024-11-28T11:36:35.000000Z
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x560c4f3100c0] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x560c4f25ba80] frame id #33 (pts_time=0.547200) selected from a set of 100 images
+[swscaler @ 0x560c4f3100c0] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/df43bf7165be4da5a8d4275371b2804d_thumbnail.jpg':
+  Metadata:
+    major_brand     : iso6
+    minor_version   : 1
+    compatible_brands: mp42iso6avc1isom
+    encoder         : Lavf60.16.100
+  Stream #0:0(eng): Video: mjpeg, yuvj420p(pc, bt470bg/bt470bg/smpte170m, progressive), 640x1138, q=2-31, 200 kb/s, 60 fps, 60 tbn (default)
+    Metadata:
+      creation_time   : 2024-11-28T11:36:35.000000Z
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=6.9 size=       0kB time=00:00:00.55 bitrate=   0.0kbits/s speed=1.84x    [image2 @ 0x560c4f331cc0] The specified filename '/tmp/df43bf7165be4da5a8d4275371b2804d_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x560c4f331cc0] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[Parsed_thumbnail_0 @ 0x560c4f25ba80] frame id #0 (pts_time=1.663089) selected from a set of 2 images
+[out#0/image2 @ 0x560c4f256cc0] video:26kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.0 q=6.9 Lsize=N/A time=00:00:00.55 bitrate=N/A speed=1.69x    
+10.0.3.3 - - [29/Nov/2024 06:48:55] "POST /upload-files HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, webp_pipe, from '/tmp/6741262235ae4754844572c49f303642.webp':
+  Duration: N/A, bitrate: N/A
+  Stream #0:0: Video: webp, yuv420p(tv, bt470bg/unknown/unknown), 1280x853, 25 fps, 25 tbr, 25 tbn
+Stream mapping:
+  Stream #0:0 -> #0:0 (webp (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x609969bef600] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x609969b57600] frame id #0 (pts_time=0.000000) selected from a set of 1 images
+[swscaler @ 0x609969bfd100] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/990088e10d154ed5b6976fff13bb5ffe_thumbnail.jpg':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: mjpeg, yuvj420p(pc, bt470bg/unknown/unknown, progressive), 640x427, q=2-31, 200 kb/s, 25 fps, 25 tbn
+    Metadata:
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=5.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    [image2 @ 0x609969b56b00] The specified filename '/tmp/990088e10d154ed5b6976fff13bb5ffe_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x609969b56b00] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[out#0/image2 @ 0x609969b54cc0] video:28kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.0 q=5.0 Lsize=N/A time=00:00:00.00 bitrate=N/A speed=   0x    
+10.0.3.3 - - [29/Nov/2024 06:52:45] "POST /upload-files HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, webp_pipe, from '/tmp/7fecb3edbb8f43188c6605910b23ae8c.webp':
+  Duration: N/A, bitrate: N/A
+  Stream #0:0: Video: webp, yuv420p(tv, bt470bg/unknown/unknown), 1280x853, 25 fps, 25 tbr, 25 tbn
+Stream mapping:
+  Stream #0:0 -> #0:0 (webp (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x581163522600] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x58116348a600] frame id #0 (pts_time=0.000000) selected from a set of 1 images
+[swscaler @ 0x581163530100] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/b35b8a1323044b54a6beb2c628bef81b_thumbnail.jpg':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: mjpeg, yuvj420p(pc, bt470bg/unknown/unknown, progressive), 640x427, q=2-31, 200 kb/s, 25 fps, 25 tbn
+    Metadata:
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=5.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    [image2 @ 0x581163489b00] The specified filename '/tmp/b35b8a1323044b54a6beb2c628bef81b_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x581163489b00] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[out#0/image2 @ 0x581163487cc0] video:28kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.0 q=5.0 Lsize=N/A time=00:00:00.00 bitrate=N/A speed=   0x    
+10.0.3.3 - - [29/Nov/2024 06:54:09] "POST /upload-files HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/3ec38a67d81c47c5bf611114ebaa6f7d.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    creation_time   : 2019-11-08T07:16:37.000000Z
+  Duration: 00:00:13.96, start: 0.000000, bitrate: 7981 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160, 7978 kb/s, 25 fps, 25 tbr, 25 tbn (default)
+    Metadata:
+      creation_time   : 2019-11-08T07:16:37.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : AVC Coding
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x60a01b6ddb40] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x60a01b73a7c0] frame id #42 (pts_time=1.680000) selected from a set of 100 images
+[swscaler @ 0x60a01b6ddb40] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/8a439d5b270745ff85a529d868487b5a_thumbnail.jpg':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: mjpeg, yuvj420p(pc, bt709, progressive), 640x360, q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      creation_time   : 2019-11-08T07:16:37.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=2.9 size=       0kB time=00:00:01.68 bitrate=   0.0kbits/s speed=0.476x    [image2 @ 0x60a01b67e800] The specified filename '/tmp/8a439d5b270745ff85a529d868487b5a_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x60a01b67e800] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[Parsed_thumbnail_0 @ 0x60a01b73a7c0] frame id #1 (pts_time=4.040000) selected from a set of 4 images
+[out#0/image2 @ 0x60a01b6798c0] video:14kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.3 q=2.9 Lsize=N/A time=00:00:01.68 bitrate=N/A speed=0.457x    
+10.0.3.3 - - [29/Nov/2024 06:54:54] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:20:14] "POST /upload-files HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, webp_pipe, from '/tmp/569b6067826a4187858edfc274b8031e.webp':
+  Duration: N/A, bitrate: N/A
+  Stream #0:0: Video: webp, yuv420p(tv, bt470bg/unknown/unknown), 1280x853, 25 fps, 25 tbr, 25 tbn
+Stream mapping:
+  Stream #0:0 -> #0:0 (webp (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x59bd4d890600] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x59bd4d7f8600] frame id #0 (pts_time=0.000000) selected from a set of 1 images
+[swscaler @ 0x59bd4d89e100] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/1f912395afaf40469c5dedbb3b87f7d1_thumbnail.jpg':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: mjpeg, yuvj420p(pc, bt470bg/unknown/unknown, progressive), 640x427, q=2-31, 200 kb/s, 25 fps, 25 tbn
+    Metadata:
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=5.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    [image2 @ 0x59bd4d7f7b00] The specified filename '/tmp/1f912395afaf40469c5dedbb3b87f7d1_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x59bd4d7f7b00] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[out#0/image2 @ 0x59bd4d7f5cc0] video:28kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.0 q=5.0 Lsize=N/A time=00:00:00.00 bitrate=N/A speed=   0x    
+10.0.3.3 - - [29/Nov/2024 07:21:16] "POST /upload-files HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/eb8b29fed1b34e23ab3b0105fc6ac223.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    creation_time   : 2019-11-08T07:16:37.000000Z
+  Duration: 00:00:13.96, start: 0.000000, bitrate: 7981 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160, 7978 kb/s, 25 fps, 25 tbr, 25 tbn (default)
+    Metadata:
+      creation_time   : 2019-11-08T07:16:37.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : AVC Coding
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x640efd1e9b40] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x640efd2467c0] frame id #42 (pts_time=1.680000) selected from a set of 100 images
+[swscaler @ 0x640efd1e9b40] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/c2e3cd8eea814d459254bbd2479de35a_thumbnail.jpg':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: mjpeg, yuvj420p(pc, bt709, progressive), 640x360, q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      creation_time   : 2019-11-08T07:16:37.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=2.9 size=       0kB time=00:00:01.68 bitrate=   0.0kbits/s speed=0.488x    [image2 @ 0x640efd18a800] The specified filename '/tmp/c2e3cd8eea814d459254bbd2479de35a_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x640efd18a800] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[Parsed_thumbnail_0 @ 0x640efd2467c0] frame id #1 (pts_time=4.040000) selected from a set of 4 images
+[out#0/image2 @ 0x640efd1858c0] video:14kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.3 q=2.9 Lsize=N/A time=00:00:01.68 bitrate=N/A speed=0.47x    
+10.0.3.3 - - [29/Nov/2024 07:22:37] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:23:53] "[31m[1mGET /upload-files HTTP/1.1[0m" 405 -
+10.0.3.3 - - [29/Nov/2024 07:27:41] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:28:16] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:29:56] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:30:09] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:30:21] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:31:05] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:32:04] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:34:28] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:34:45] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:34:47] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:37:59] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:38:00] "POST /upload HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, webp_pipe, from '/tmp/f86990707aba49b5b9e0859e19f7ae63.webp':
+  Duration: N/A, bitrate: N/A
+  Stream #0:0: Video: webp, yuv420p(tv, bt470bg/unknown/unknown), 1280x853, 25 fps, 25 tbr, 25 tbn
+Stream mapping:
+  Stream #0:0 -> #0:0 (webp (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x630a8e31f600] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x630a8e287600] frame id #0 (pts_time=0.000000) selected from a set of 1 images
+[swscaler @ 0x630a8e32d100] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/e2b4f9a3be5c40598fd6e91e1093598f_thumbnail.jpg':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: mjpeg, yuvj420p(pc, bt470bg/unknown/unknown, progressive), 640x427, q=2-31, 200 kb/s, 25 fps, 25 tbn
+    Metadata:
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=5.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    [image2 @ 0x630a8e286b00] The specified filename '/tmp/e2b4f9a3be5c40598fd6e91e1093598f_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x630a8e286b00] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[out#0/image2 @ 0x630a8e284cc0] video:28kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.0 q=5.0 Lsize=N/A time=00:00:00.00 bitrate=N/A speed=   0x    
+10.0.3.3 - - [29/Nov/2024 07:39:16] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:39:17] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:39:17] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:43:10] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:43:21] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:45:57] "POST /upload HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/82fca6a5a6ce4a65a3ff42705df91826.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    creation_time   : 2021-02-12T12:58:01.000000Z
+  Duration: 00:00:07.55, start: 0.000000, bitrate: 5092 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920, 4839 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)
+    Metadata:
+      creation_time   : 2021-02-12T12:58:01.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : AVC Coding
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 253 kb/s (default)
+    Metadata:
+      creation_time   : 2021-02-12T12:58:01.000000Z
+      handler_name    : L-SMASH Audio Handler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x58c3adc75b40] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x58c3addc5300] frame id #59 (pts_time=1.968633) selected from a set of 100 images
+[swscaler @ 0x58c3ae12afc0] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/0a0bb796ad214f72a43228495f6fe455_thumbnail.jpg':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: mjpeg, yuvj420p(pc, bt709, progressive), 640x1138, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      creation_time   : 2021-02-12T12:58:01.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[image2 @ 0x58c3addc92c0] The specified filename '/tmp/0a0bb796ad214f72a43228495f6fe455_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x58c3addc92c0] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+frame=    1 fps=0.0 q=6.4 size=N/A time=00:00:00.00 bitrate=N/A dup=59 drop=0 speed=   0x    [Parsed_thumbnail_0 @ 0x58c3addc5300] frame id #2 (pts_time=3.403400) selected from a set of 4 images
+[out#0/image2 @ 0x58c3adc4e040] video:73kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.0 q=6.4 Lsize=N/A time=00:00:00.00 bitrate=N/A dup=59 drop=0 speed=   0x    
+10.0.3.3 - - [29/Nov/2024 07:55:12] "POST /upload-files HTTP/1.1" 200 -
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/8f185cbd619f405a8d417728fdb3912a.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    creation_time   : 2021-02-12T12:58:01.000000Z
+  Duration: 00:00:07.55, start: 0.000000, bitrate: 5092 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920, 4839 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)
+    Metadata:
+      creation_time   : 2021-02-12T12:58:01.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : AVC Coding
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 253 kb/s (default)
+    Metadata:
+      creation_time   : 2021-02-12T12:58:01.000000Z
+      handler_name    : L-SMASH Audio Handler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x5be408043b40] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x5be408193300] frame id #59 (pts_time=1.968633) selected from a set of 100 images
+[swscaler @ 0x5be4084f8fc0] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/25016efc4cd64d4b9fc9fad2c29e42a6_thumbnail.jpg':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: mjpeg, yuvj420p(pc, bt709, progressive), 640x1138, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      creation_time   : 2021-02-12T12:58:01.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[image2 @ 0x5be4081972c0] The specified filename '/tmp/25016efc4cd64d4b9fc9fad2c29e42a6_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x5be4081972c0] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+frame=    1 fps=0.0 q=6.4 size=N/A time=00:00:00.00 bitrate=N/A dup=59 drop=0 speed=   0x    [Parsed_thumbnail_0 @ 0x5be408193300] frame id #2 (pts_time=3.403400) selected from a set of 4 images
+[out#0/image2 @ 0x5be40801c040] video:73kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.0 q=6.4 Lsize=N/A time=00:00:00.00 bitrate=N/A dup=59 drop=0 speed=   0x    
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/5c37181678384d05915e7f139a23c1d3.mp4':
+  Metadata:
+    major_brand     : iso5
+    minor_version   : 512
+    compatible_brands: iso5iso6mp41
+    encoder         : Lavf60.16.100
+  Duration: 00:00:05.03, start: 0.000000, bitrate: 16319 kb/s
+  Stream #0:0[0x1](eng): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920, 16316 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : Core Media Video
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 libx264
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x5f672086d140] deprecated pixel format used, make sure you did set range correctly
+[Parsed_thumbnail_0 @ 0x5f672088cc40] frame id #28 (pts_time=0.933333) selected from a set of 100 images
+[swscaler @ 0x5f67208db440] deprecated pixel format used, make sure you did set range correctly
+    Last message repeated 2 times
+Output #0, image2, to '/tmp/71986c7baff5468ebf20635084f558ca_thumbnail.jpg':
+  Metadata:
+    major_brand     : iso5
+    minor_version   : 512
+    compatible_brands: iso5iso6mp41
+    encoder         : Lavf60.16.100
+  Stream #0:0(eng): Video: mjpeg, yuvj420p(pc, bt709, progressive), 640x1138, q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+    Metadata:
+      handler_name    : Core Media Video
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=7.2 size=       0kB time=00:00:00.93 bitrate=   0.0kbits/s speed=0.749x    [image2 @ 0x5f67207ad8c0] The specified filename '/tmp/71986c7baff5468ebf20635084f558ca_thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x5f67207ad8c0] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[Parsed_thumbnail_0 @ 0x5f672088cc40] frame id #1 (pts_time=3.366667) selected from a set of 4 images
+[out#0/image2 @ 0x5f67207ac3c0] video:91kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=    1 fps=0.8 q=7.2 Lsize=N/A time=00:00:00.93 bitrate=N/A speed=0.711x    
+10.0.3.3 - - [29/Nov/2024 07:56:44] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:56:45] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 07:58:36] "POST /upload HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 08:08:41] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 08:09:25] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 08:10:46] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 08:11:37] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 08:12:23] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 08:12:45] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 08:13:11] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 08:13:39] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 08:13:56] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 08:15:37] "POST /upload-files HTTP/1.1" 200 -
+10.0.3.3 - - [29/Nov/2024 08:16:55] "[31m[1mPOST /upload-files HTTP/1.1[0m" 400 -
+ * Detected change in '/home/sparx/video-processing/routes.py', reloading
+ * Restarting with stat
+Traceback (most recent call last):
+  File "/home/sparx/video-processing/app.py", line 4, in <module>
+    app, celery = create_app()
+                  ^^^^^^^^^^^^
+  File "/home/sparx/video-processing/factory.py", line 45, in create_app
+    register_routes(app)
+  File "/home/sparx/video-processing/routes.py", line 78, in register_routes
+    @app.route("/status/<int:video_id>", methods=["GET"])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sparx/video-processing/myenv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 362, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/home/sparx/video-processing/myenv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 47, in wrapper_func
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sparx/video-processing/myenv/lib/python3.12/site-packages/flask/sansio/app.py", line 657, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: decorator

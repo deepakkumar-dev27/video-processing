@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - Video Processing</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css">
+    <style>
+        :root {
+            --primary-color: #0891b2;
+            --secondary-color: #0e7490;
+            --success-color: #059669;
+            --text-dark: #0f172a;
+            --text-light: #f8fafc;
+            --background-light: #ffffff;
+            --background-dark: #1e293b;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            padding: 20px;
+        }
+
+        .login-container {
+            background: var(--background-light);
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 400px;
+            padding: 2rem;
+        }
+
+        .login-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .login-header img {
+            width: auto;
+            height: 60px;
+            margin-bottom: 1rem;
+        }
+
+        .login-header h1 {
+            color: var(--text-dark);
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .login-form .input-group {
+            position: relative;
+        }
+
+        .login-form .input-group-text {
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            z-index: 4;
+            background: none;
+            border: none;
+            color: #6c757d;
+            display: flex;
+            align-items: center;
+            padding: 0.75rem;
+        }
+
+        .login-form .form-control {
+            padding-left: 2.5rem;
+            background-color: #f0f2f5;
+            border: none;
+            height: 45px;
+        }
+
+        .login-form .input-group:focus-within .input-group-text {
+            color: var(--primary-color);
+        }
+
+        .login-form .form-control:focus {
+            background-color: #f0f2f5;
+            box-shadow: none;
+        }
+
+        .login-form label {
+            margin-bottom: 0.5rem;
+            color: #333;
+            font-weight: normal;
+        }
+
+        .login-form .btn-primary {
+            width: 100%;
+            padding: 0.75rem;
+            background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+            border: none;
+            border-radius: 8px;
+            font-weight: 500;
+            margin-top: 1rem;
+        }
+
+        .login-form .btn-primary:hover {
+            background: linear-gradient(45deg, var(--secondary-color), var(--primary-color));
+        }
+
+        .alert {
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-header">
+            <img src="{{ url_for('static', filename='sparxit-logo.png') }}" alt="Sparx IT Logo">
+            <h1>Admin Login</h1>
+            <p class="text-muted">Enter your credentials to continue</p>
+        </div>
+
+        {% if error %}
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            {{ error }}
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+        {% endif %}
+
+        <form class="login-form" method="POST" action="{{ url_for('admin_login') }}">
+            <div class="mb-3">
+                <label for="username">Username</label>
+                <div class="input-group">
+                    <div class="input-group-text">
+                        <i class="bi bi-person-fill"></i>
+                    </div>
+                    <input type="text" class="form-control" id="username" name="username" required>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label for="password">Password</label>
+                <div class="input-group">
+                    <div class="input-group-text">
+                        <i class="bi bi-lock-fill"></i>
+                    </div>
+                    <input type="password" class="form-control" id="password" name="password" required>
+                </div>
+            </div>
+            <button type="submit" class="btn btn-primary">
+                Login
+            </button>
+        </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

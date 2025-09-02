@@ -1,0 +1,32 @@
+🎉 **Exciting Update: New Admin Panel for Video Processing API** 🎉  
+
+Until today, our **Video Processing API** was integrated into **Hycbase** and **What’s Your A?** apps, providing seamless video processing capabilities. However, we’ve taken things a step further by creating a **dedicated Admin Panel** and optimizing the entire workflow to enhance user management and efficiency.  
+
+### **Current Workflow Overview:**  
+1. **Client Registration:**  
+   - Clients register using their storage credentials (R2 or S3).  
+   - Upon successful registration, they receive a unique **hash_token** for accessing the Video Processing API.  
+
+2. **API Integration:**  
+   - The hash_token allows clients to process videos directly through our API.  
+
+3. **Enhanced Admin Features:**  
+   - **Add and Delete Clients:** Admins can now manage clients directly from the panel.  
+   - **Analytics and Tracking:**  
+     - View and monitor clients through an intuitive dashboard.  
+     - **Pie Chart Visualization:** Track client distribution across storage types (R2 or S3) and other data metrics.  
+
+4. **Upload Workflow Optimization:**  
+   - After client verification, files are uploaded to the server.  
+   - **Server Update:** Currently, the server hosts only the API with a **-1 level version**, but now it’s ready for upgrades.  
+
+---
+
+The new **Admin Panel** improves visibility, control, and scalability for managing our Video Processing API users. We’re excited about these advancements and look forward to seeing how they empower our partners and clients.  
+
+Stay tuned for the next version rollout! 🚀
+
+
+Here you can find url of demo video :-
+
+https://drive.google.com/file/d/1yte4RF__V0TPx0Sp46G1nLC_536n6xSp/view?usp=drive_link
